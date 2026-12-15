@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Beta feedback | Ostomy University</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f4f3ed">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon_io/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="../assets/images/favicon_io/apple-touch-icon.png">
+</head>
+<body>
+  <header class="header">
+    <div class="nav" style="max-width:720px">
+      <a class="brand" href="https://www.ostomyuniversity.com/"><img src="../assets/images/logo.png" alt="">Ostomy University</a>
+      <span class="eyebrow" style="margin:0"><i></i>Beta</span>
+    </div>
+  </header>
+  <main class="beta">
+    <div class="intro">
+      <h1>Rate the <mark>beta.</mark></h1>
+      <p class="lead">Thank you for testing Ostomy University. Rate each part of the app and tell us what worked and what didn’t. Skip anything you didn’t use. It takes about 5 minutes.</p>
+    </div>
+
+    <form id="feedback">
+      <section class="card">
+        <h3>About you</h3>
+        <p>So we know who to thank and which phone you tested on.</p>
+        <div class="fields">
+          <label>Name<input name="name" maxlength="120" autocomplete="name" placeholder="Your name"></label>
+          <label>Email<input name="email" type="email" required maxlength="200" autocomplete="email" placeholder="you@example.com"></label>
+          <label>Phone type<select name="platform"><option>iPhone</option><option>Android</option></select></label>
+          <label>Phone model<input name="model" maxlength="80" placeholder="e.g. iPhone 15, Galaxy S23"></label>
+        </div>
+      </section>
+
+      <div id="areas"></div>
+
+      <section class="card">
+        <small>Last step</small>
+        <h3>Overall</h3>
+        <p>Your rating for the app as a whole.</p>
+        <div id="overall"></div>
+        <label>Would you recommend it to someone with a stoma?</label>
+        <div class="pills" style="margin-top:10px">
+          <label><input type="radio" name="recommend" value="yes" required><span>Yes</span></label>
+          <label><input type="radio" name="recommend" value="maybe"><span>Maybe</span></label>
+          <label><input type="radio" name="recommend" value="no"><span>No</span></label>
+        </div>
+        <div class="fields" style="grid-template-columns:1fr">
+          <label>Bugs or crashes you ran into<textarea name="bugs" rows="3" maxlength="5000" placeholder="What happened, and what were you doing at the time?"></textarea></label>
+          <label>What should we add or change?<textarea name="wishes" rows="3" maxlength="5000" placeholder="Anything missing, confusing or annoying"></textarea></label>
+        </div>
+        <p id="note" role="status"></p>
+      </section>
+
+      <div class="send"><div>
+        <span id="count"></span>
+        <span class="track-bar"><i id="bar"></i></span>
+        <button class="button" type="submit">Send feedback</button>
+      </div></div>
+    </form>
+
+    <div class="thanks">
+      <h1>Thank <mark>you.</mark></h1>
+      <p class="lead">Your feedback is in. It goes straight to the team and shapes what we fix before launch.</p>
+    </div>
+  </main>
+  <script type="module" src="../assets/js/beta.js"></script>
+</body>
+</html>

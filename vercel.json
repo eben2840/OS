@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "beta.ostomyuniversity.com" }], "destination": "/beta/index.html" },
+    { "source": "/results", "has": [{ "type": "host", "value": "beta.ostomyuniversity.com" }], "destination": "/beta/results.html" }
+  ]
+}
